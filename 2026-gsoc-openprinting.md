@@ -58,7 +58,7 @@ See also the [Debian documentation about driverless printing with CUPS](https://
 
 We are also moving to [sandboxed packaging](https://openprinting.github.io/current/#distribution-independent-packaging) in modern operating system distributions, where applications are completely isolated from each other, having their own file systems and well-defined paths and interfaces to communicate with other applications. 
 
-And already several years ago [we moved from PostScript to PDF as standard data format]([https://openprinting.github.io/achievements/#pdf-instead-of-postscript-as-standard-print-job-format|we moved from PostScript to PDF as standard data format]] for print jobs.
+And already several years ago [we moved from PostScript to PDF as standard data format](https://openprinting.github.io/achievements/#pdf-instead-of-postscript-as-standard-print-job-format) for print jobs.
 
 All this made us rethink how printer drivers should look like. Michael Sweet has already deprecated PPD files more than a decade ago, when we switched to PDF-centric printing (and the PostScript format is also not developed any more by Adobe), but due to lack of a replacement we have continued using them. Some years ago Michael Sweet introduced the [concept of Printer Applications](https://openprinting.github.io/achievements/#all-free-drivers-in-a-ppd-less-world---or---all-free-drivers-in-snaps) as replacement for the classic CUPS printer drivers.
 
@@ -158,27 +158,27 @@ See also
   * [OpenPrinting News and Events](https://openprinting.github.io/news/) - Monthly news post, software releases, ...
   * [OpenPrinting mailing list archive](https://lore.kernel.org/printing-architecture/) - Our recent discussions about the development of the printing architecture
 
-======Project Ideas======
+## Project Ideas
 
 NOTE: Further project ideas can get added at any time before the contributor application deadline. The already listed project ideas can get updated, like correcting mistakes and completing information, like the mentor lists.
 
 So please have a look here from time to time ...
 
-=====system-config-printer vs. CUPS 3.x=====
+### system-config-printer vs. CUPS 3.x
 
 1 contributor full-size (350 hours), Level of difficulty: Hard
 
-As we have made the "Printers" module of the GNOME Control Center and the KDE Print Manager supporting CUPS 3.x in several GSoC projects we need to do the same for the [[https://github.com/OpenPrinting/system-config-printer|system-config-printer]]. And this is what this project is about.
+As we have made the "Printers" module of the GNOME Control Center and the KDE Print Manager supporting CUPS 3.x in several GSoC projects we need to do the same for the [system-config-printer](https://github.com/OpenPrinting/system-config-printer). And this is what this project is about.
 
 For the local server of CUPS 3.x the main view does not need to display CUPS queues as defined in `/etc/cups/printers.conf` with PPD files any more but instead, it has to display IPP print destinations (driverless network and IPP-over-USB printers, Printer Applications, shared remote CUPS queues) as on all these we can print, without a CUPS queue needing to be created, because CUPS creates a temporary one when needed. The destinations have to be grouped, when they come from the same device, server, or Printer Application, and the IPP destinations are configured by their admin web interfaces, so we have to add buttons to open these interfaces.
 
 The "Add Printer" dialog will continue to exist, but to list non-driverless (legacy or specialty) printers and assign Printer Applications instead of PPD files to them.
 
-Actually we will only add the new functionality and not remove the old one, meaning displaying both IPP destinations and classic CUPS queues, and in the "Add Printer" part allow for assigning both PPD files and Printer Applications (latter preferred), so that once the new Print Manager in place we can make a smooth transition from CUPS 2.x to CUPS 3.x at any time, and also, CUPS 2.x already supports IPP print destinations without permanent CUPS queue, so also for CUPS 2.x users modern, driverless printers will just appear and they do not try to unecessarily create queues for them.
+Actually we will only add the new functionality and not remove the old one, meaning displaying both IPP destinations and classic CUPS queues, and in the "Add Printer" part allow for assigning both PPD files and Printer Applications (latter preferred), so that once the new Print Manager in place we can make a smooth transition from CUPS 2.x to CUPS 3.x at any time, and also, CUPS 2.x already supports IPP print destinations without permanent CUPS queue, so also for CUPS 2.x users modern, driverless printers will just appear and they do not try to unnecessarily create queues for them.
 
-As system-config-printer is written in Python, we will use the new Python bindings for [[https://github.com/OpenPrinting/libcups|libcups3]], as [[https://soumyadghosh.github.io/website/interns/gsoc-2025/gsoc-final-submission|Soumyadeep Ghosh has created them in GSoC 2025]].
+As system-config-printer is written in Python, we will use the new Python bindings for [libcups3](https://github.com/OpenPrinting/libcups), as [Soumyadeep Ghosh has created them in GSoC 2025](https://soumyadghosh.github.io/website/interns/gsoc-2025/gsoc-final-submission).
 
-There was already some work on system-config-printer to bring it towards CUPS 3.x in [[https://github.com/TheJayas/GSoC-2024-Final-Report|GSoC 2024]]. This work could perhaps give some inspirations, but here we want system-config-printer use the new pyCUPS now, for optimization and minimization of code duplication.
+There was already some work on system-config-printer to bring it towards CUPS 3.x in [GSoC 2024](https://github.com/TheJayas/GSoC-2024-Final-Report). This work could perhaps give some inspirations, but here we want system-config-printer use the new pyCUPS now, for optimization and minimization of code duplication.
 
 Mentors: Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Soumyadeep Ghosh, creator of the Python bindings for libcups3 (soumyadeepghosh2004 at zohomail dot in), Zdenek Dohnal, Printing Maintainer at Red Hat (zdohnal at redhat dot com), TBD
 
@@ -186,13 +186,13 @@ Desired knowledge: Python, C, CUPS
 
 Code License: GPL-2+ (GPL 2 or any later version)
 
-=====COSMIC Desktop: Printer setup tool and print dialog=====
+### COSMIC Desktop: Printer setup tool and print dialog
 
 2 (perhaps 3) contributors full-size (350 hours), Level of difficulty: Hard
 
-[[https://system76.com/cosmic|COSMIC]] is a desktop environment completely written in Rust. Rust is memory-safe and with this we expect much more stability and robustness, and less potential security vulnerabilities.
+[COSMIC](https://system76.com/cosmic) is a desktop environment completely written in Rust. Rust is memory-safe and with this we expect much more stability and robustness, and less potential security vulnerabilities.
 
-COSMIC as the standard desktop of the [[https://pop.system76.com/|Pop!_OS]] operating system which comes on [[https://system76.com/|System 76]] laptops. It is meant as a complete, feature-rich desktop, like KDE and GNOME are. and its development is happening really quickly (but one needs to take into account that it gets the momentum of a hardware vendor).
+COSMIC as the standard desktop of the [Pop!_OS](https://pop.system76.com/) operating system which comes on [System 76](https://system76.com/) laptops. It is meant as a complete, feature-rich desktop, like KDE and GNOME are. and its development is happening really quickly (but one needs to take into account that it gets the momentum of a hardware vendor).
 
 As COSMIC seems to want to be the third "big player" with KDE and GNOME, it will also need solid printing support, and for this OpenPrinting is working together with the COSMIC developers at System 76.
 
@@ -206,7 +206,7 @@ The contributors will be guided by developers and designers from System 76 to ge
 
 The whole software is to be written in Rust, to integrate in COSMIC which is by itself written in Rust.
 
-Rust bindings for the needed OpenPrinting libraries are already in place, written in last year's GSoC: [[https://github.com/Gmin2/cups-rs|libcups]], [[https://github.com/TitikshaBansal/cpdb-rs|cpdb-libs]]
+Rust bindings for the needed OpenPrinting libraries are already in place, written in last year's GSoC: [libcups](https://github.com/Gmin2/cups-rs), [cpdb-libs](https://github.com/TitikshaBansal/cpdb-rs)
 
 Mentors: Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Michael Murphy, COSMIC developer at System 76 (michael at mmurphy dot dev), Mintu Gogoi, creator of the Rust bindings for libcups (mintugogoi567 at gmail dot com), Titiksha Bansal, creator of the Rust bindings for cpdb-libs (titikshabansal0209 at gmail dot com), COSMIC developers TBD
 
@@ -214,13 +214,13 @@ Desired knowledge: Rust, CUPS, desktop programming
 
 Code License: GPL-3+ (GPL 3 or any later version)
 
-=====AI-Driven Printer Compatibility and Recommendation Portal - Printer Data Intelligence & ML Pipeline=====
+### AI-Driven Printer Compatibility and Recommendation Portal - Printer Data Intelligence & ML Pipeline
 
 **AI/ML-related project**
 
 1 contributor, large-size (350 hours), Level of difficulty: Hard
 
-OpenPrinting maintains large and continuously evolving datasets such as the [[https://www.openprinting.org/printers/|Foomatic printer database]] and [[https://openprinting.github.io/printers/|driverless printer support]] lists. While these datasets are rich in information, they are currently consumed as static listings, requiring users to manually reason about printer compatibility, feature equivalence, and suitable alternatives. As the number of supported printers continues to grow, this approach becomes increasingly difficult to maintain and use effectively.
+OpenPrinting maintains large and continuously evolving datasets such as the [Foomatic printer database](https://www.openprinting.org/printers/) and [driverless printer support](https://openprinting.github.io/printers/) lists. While these datasets are rich in information, they are currently consumed as static listings, requiring users to manually reason about printer compatibility, feature equivalence, and suitable alternatives. As the number of supported printers continues to grow, this approach becomes increasingly difficult to maintain and use effectively.
 
 The objective of this project is to design and implement an **offline, reproducible machine-learning pipeline** that transforms OpenPrinting’s printer metadata into structured, actionable intelligence suitable for downstream web applications.
 
@@ -242,7 +242,7 @@ Desired Knowledge: Python, Data Engineering (pandas, numpy), ML fundamentals, Gi
 
 Code License: Apache 2.0
 
-=====AI-Driven Printer Compatibility and Recommendation Portal - Intelligent Printer Discovery & Recommendation Web Interface=====
+### AI-Driven Printer Compatibility and Recommendation Portal - Intelligent Printer Discovery & Recommendation Web Interface
 
 **AI/ML-related project**
 
@@ -270,7 +270,7 @@ Desired Knowledge: JavaScript, ReactJS/NextJS, static site development (GitHub P
 
 Code License: Apache 2.0
 
-=====Automated and LLM-Assisted Fuzz Harness Generation for OpenPrinting Projects=====
+### Automated and LLM-Assisted Fuzz Harness Generation for OpenPrinting Projects
 
 **Security- and AI-related project**
 
@@ -278,11 +278,11 @@ Code License: Apache 2.0
 
 **Background**
 
-OpenPrinting maintains a set of widely deployed printing-related open-source projects, most of which are written in %%C/C++%% and therefore prone to memory safety vulnerabilities. Recent CVEs in OpenPrinting components highlight the need for systematic, scalable, and automated fuzz testing to improve software security and robustness.
+OpenPrinting maintains a set of widely deployed printing-related open-source projects, most of which are written in C/C++ and therefore prone to memory safety vulnerabilities. Recent CVEs in OpenPrinting components highlight the need for systematic, scalable, and automated fuzz testing to improve software security and robustness.
 
 OpenPrinting has actively collaborated with Google OSS-Fuzz, integrating multiple core projects (cups, libcups, cups-filters, libcupsfilters, cups-browsed) and fixing dozens of critical bugs. However, due to the size and complexity of the ecosystem, manual fuzz harness development does not scale, and coverage remains insufficient for many critical code paths.
 
-Building on last year’s GSoC work, OpenPrinting now has an experimental LLM-assisted fuzz harness generation framework, light-fuzz-gen (https://github.com/pushinl/light-fuzz-gen), which demonstrates the feasibility of automatically generating and refining fuzz harnesses for complex %%C/C++%% codebases.
+Building on last year’s GSoC work, OpenPrinting now has an experimental LLM-assisted fuzz harness generation framework, light-fuzz-gen (<https://github.com/pushinl/light-fuzz-gen>), which demonstrates the feasibility of automatically generating and refining fuzz harnesses for complex C/C++ codebases.
 
 Despite existing OSS-Fuzz integrations, OpenPrinting still faces several challenges:
   * Fuzz harness creation remains labor-intensive and expert-driven
@@ -296,7 +296,7 @@ Specific objectives include:
 
   * Extending light-fuzz-gen
     * Improve the robustness and generality of the existing framework
-    * Support more complex %%C/C++%% APIs and project layouts
+    * Support more complex C/C++ APIs and project layouts
     * Enhance prompt strategies and harness templates for better coverage
   * Automated Fuzz Harness Generation
     * Automatically generate new fuzz harnesses for additional OpenPrinting projects
@@ -309,11 +309,11 @@ Specific objectives include:
 
 Mentors: Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Jiongchi Yu, PhD Candidate at Singapore Management University (jiongchiyu at gmail dot com), Zixuan Liu (pushinliu at gmail dot com)
 
-Desired Knowledge: %%C/C++%% programming, software testing (fuzzing), optional experience with %%AFL++%%, libFuzzer, or similar tools, familiarity with containerization (Docker), interest in software security and systems programming
+Desired Knowledge: C/C++ programming, software testing (fuzzing), optional experience with AFL++, libFuzzer, or similar tools, familiarity with containerization (Docker), interest in software security and systems programming
 
 Code License: Apache 2.0, MIT (depending on the OpenPrinting project)
 
-=====System-Level Fuzzing for Parsing Features in OpenPrinting Projects=====
+### System-Level Fuzzing for Parsing Features in OpenPrinting Projects
 
 **Security-related project**
 
@@ -321,9 +321,9 @@ Code License: Apache 2.0, MIT (depending on the OpenPrinting project)
 
 **Description**
 
-OpenPrinting projects such as cups-filters and libcupsfilters contain extensive and complex media parsing code, responsible for handling diverse input formats (e.g., PDF, raster, images). While these components are critical for system stability and security, existing fuzzers currently exercise only a small subset of their functionality, leaving many parsing paths untested. Detailed issue can be referred here: https://github.com/OpenPrinting/fuzzing/issues/47.
+OpenPrinting projects such as cups-filters and libcupsfilters contain extensive and complex media parsing code, responsible for handling diverse input formats (e.g., PDF, raster, images). While these components are critical for system stability and security, existing fuzzers currently exercise only a small subset of their functionality, leaving many parsing paths untested. Detailed issue can be referred here: <https://github.com/OpenPrinting/fuzzing/issues/47>.
 
-This project proposes building a system-level fuzzing infrastructure that feeds raw media files directly into cups-filters tools or filter pipelines, instead of relying solely on narrow, function-level fuzz harnesses. Using modern coverage-guided fuzzers such as %%AFL++%%, the project aims to significantly expand code coverage, uncover new crashes and vulnerabilities, and improve the overall robustness of OpenPrinting’s media processing stack.
+This project proposes building a system-level fuzzing infrastructure that feeds raw media files directly into cups-filters tools or filter pipelines, instead of relying solely on narrow, function-level fuzz harnesses. Using modern coverage-guided fuzzers such as AFL++, the project aims to significantly expand code coverage, uncover new crashes and vulnerabilities, and improve the overall robustness of OpenPrinting’s media processing stack.
 
 **Project Goals**
 
@@ -351,17 +351,17 @@ By the end of the project, the contributor is expected to deliver: (1) A maintai
 
 Mentors: Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Jiongchi Yu, PhD Candidate, Singapore Management University (jiongchiyu at gmail dot com), Günther Noack (gnoack at google dot com)
 
-Desired Knowledge: %%C/C++%% programming, software testing (fuzzing), optional experience with %%AFL++%%, libFuzzer, or similar tools, familiarity with containerization (Docker), interest in software security and systems programming
+Desired Knowledge: C/C++ programming, software testing (fuzzing), optional experience with AFL++, libFuzzer, or similar tools, familiarity with containerization (Docker), interest in software security and systems programming
 
 Code License: Apache 2.0, MIT (depending on the OpenPrinting project)
 
-=====Fuzz/Test go-cpython=====
+### Fuzz/Test go-cpython
 
 **Security-related project**
 
 1 contributor, large-size (350 hours), Level of difficulty: Intermediate
 
-The [[https://github.com/OpenPrinting/go-mfp|go-mfp]] project includes its own implementation of a CPython binding for Go, which enables Python scripting to be embedded into Go programs.
+The [go-mfp](https://github.com/OpenPrinting/go-mfp) project includes its own implementation of a CPython binding for Go, which enables Python scripting to be embedded into Go programs.
 
 While other bindings exist, this implementation offers several unique features:
 
@@ -381,7 +381,7 @@ Desired Knowledge: Programming in C and Go, Fuzz testing
 
 Code License: BSD 2-Clause "Simplified" License
 
-=====Porting OpenPrinting Software to Zephyr=====
+### Porting OpenPrinting Software to Zephyr
 
 1 contributor, large-size (350 hours), Level of difficulty: Intermediate
 
@@ -389,7 +389,7 @@ As printers move further toward driverless IPP Everywhere printing, OpenPrinting
 
 This project aims to address this issue by continuing the porting of the OpenPrinting printing stack, including libraries like libcups and parts of PAPPL, as well as applications such as PAPPL and CUPS, to Zephyr, a major open-source RTOS. Furthermore, details on hardware requirements, IPP-over-USB communication with printers, and software changes should be investigated.
 
-This project is the continuation of [[https://hubertyguan.github.io/GSoC-2025/posts/final/|Hubert Guan's GSoC 2025 project]].
+This project is the continuation of [Hubert Guan's GSoC 2025 project](https://hubertyguan.github.io/GSoC-2025/posts/final/).
 
 Mentors: Iuliana Prodan (iuliana dot prodan at gmail dot com), Hubert Guan (hubertyguan at gmail dot com), Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Zephyr developers TBD
 
@@ -397,11 +397,11 @@ Desired Knowledge: C programming (Rust is also desirable), real-time operating s
 
 Code License: Apache 2.0, MIT (licenses of the OpenPrinting projects)
 
-=====Build a Full Print System Testing Pipeline=====
+### Build a Full Print System Testing Pipeline
 
 1 contributor, large-size (350 hours), Level of difficulty: Hard
 
-We currently have a [[https://github.com/OpenPrinting/go-mfp|printer simulator]] (still a work in progress, but already functional for many tests) and an [[https://github.com/Sanskary2303/OpenPrinting-Image-Evaluation|image evaluation framework]], both created as part of a GSoC 2025 project.
+We currently have a [printer simulator](https://github.com/OpenPrinting/go-mfp) (still a work in progress, but already functional for many tests) and an [image evaluation framework](https://github.com/Sanskary2303/OpenPrinting-Image-Evaluation), both created as part of a GSoC 2025 project.
 
 The missing piece is integrating them into a complete system.
 
@@ -432,7 +432,7 @@ Desired Knowledge: Programming in Go and Python
 
 Code License: BSD 2-Clause "Simplified" License
 
-=====Validation of the IANA IPP Registrations Database=====
+### Validation of the IANA IPP Registrations Database
 
 1 contributor, large-size (350 hours), Level of difficulty: Intermediate
 
@@ -440,7 +440,7 @@ IANA maintains the IPP protocol registrations database. This database contains f
 
 The database is available in a machine-readable format (a large XML file) and can be downloaded from the IANA website:
 
-https://www.iana.org/assignments/ipp-registrations/ipp-registrations.xml
+<https://www.iana.org/assignments/ipp-registrations/ipp-registrations.xml>
 
 The go-mfp project uses this database as its source of knowledge about IPP attributes.
 
@@ -450,28 +450,28 @@ However, it still contains some errors. For example:
 
 1. Job Template/stitching/stitching-method(extension): Broken syntax.
 
-    Currently: type2 keyword] (note the stray ']' character at the end)
-    Correct: type2 keyword
+> Currently: type2 keyword] (note the stray ']' character at the end)
+> Correct: type2 keyword
 
 2. System Status/system-config-changes: Broken syntax.
 
-    Currently: integer:0:MAX
-    Correct: integer(0:MAX)
+> Currently: integer:0:MAX
+> Correct: integer(0:MAX)
 
 3. Operation/client-patches: Unnecessary apostrophes in syntax.
 
-    Currently: text(255) | 'no-value'
-    Correct: text(255) | no-value
+> Currently: text(255) | 'no-value'
+> Correct: text(255) | no-value
 
 4. Document Status/imposition-template-actual: Missing parentheses in syntax.
 
-    Currently: 1setOf type2 keyword | name
-    Correct: 1setOf type2 (keyword | name)
+> Currently: 1setOf type2 keyword | name
+> Correct: 1setOf type2 (keyword | name)
 
 5. Job Status/force-front-side-actual: Duplicated 1setOf keyword.
 
-        Currently: 1setOf (1setOf integer(1:MAX))
-        Correct: 1setOf integer(1:MAX)
+> Currently: 1setOf (1setOf integer(1:MAX))
+> Correct: 1setOf integer(1:MAX)
 
 Note 1: 1setOf cannot be nested.
 
@@ -489,7 +489,7 @@ Note 2: The same error exists in the PWG-5100.8.pdf standard document.
 
 This list is not exhaustive and is provided only as an example. A more comprehensive list can be found here:
 
-https://github.com/OpenPrinting/go-mfp/blob/master/proto/ipp/iana/errata.xml
+<https://github.com/OpenPrinting/go-mfp/blob/master/proto/ipp/iana/errata.xml>
 
 The goal of this project is to develop a tool that validates the IANA IPP registration database for formal consistency and to collaborate with the IETF PWG group (e.g., M. Sweet) on reporting and fixing the identified issues.
 
@@ -503,7 +503,7 @@ Desired Knowledge: Programming in at least one of C or Go, reading standards and
 
 Code License: BSD 2-Clause "Simplified" License
 
-=====​Cloud-Native Packaging for CUPS and Printer​ ​Applications​=====
+### ​Cloud-Native Packaging for CUPS and Printer​ ​Applications​
 ​
 1 contributor, large-size (350 hours), Level of difficulty: Intermediate
 
@@ -537,7 +537,7 @@ Desired knowledge: Experience with containers and cloud-native technologies​, 
 
 Code License: Apache 2.0
 
-=====Build a Full Print System Testing Pipeline
+### Build a Full Print System Testing Pipeline
 
 We currently have a printer simulator (still a work in progress, but already functional for many tests) and an image evaluation framework, both created as part of a GSoC 2025 project.
 
@@ -567,7 +567,7 @@ An alternative would be to write the main program in Python. In that case, we wo
 Complexity: Medium to High
 Programming Languages: Go, Python
 
-=====CI Testing programs for libpappl-retrofit and libppd=====
+### CI Testing programs for libpappl-retrofit and libppd
 
 1 contributor full-size (350 hours), Level of difficulty: Intermediate
 
@@ -583,7 +583,7 @@ Test programs are also needed for the so-called 'autopkgtest' tests which are ad
 
 In addition, instruction files and shell scripts are needed to build the software on different platforms/environments, run tests, create GitHub Actions (for the automatic triggering on each commit ...).
 
-This subject got discussed on the OpenPrinting micro-conference on Linux Plumbers 2022: ([[https://openprinting.github.io/OpenPrinting-News-September-2022/#openprinting-micro-conference-on-the-linux-plumbers-2022|Summary]], [[https://lpc.events/event/16/contributions/1161/attachments/942/1851/lpc-printing-ci-2022.pdf|Slides]], [[https://www.youtube.com/watch?v=c--Uki7cvGE|Video]])
+This subject got discussed on the OpenPrinting micro-conference on Linux Plumbers 2022: ([Summary](https://openprinting.github.io/OpenPrinting-News-September-2022/#openprinting-micro-conference-on-the-linux-plumbers-2022), [Slides](https://lpc.events/event/16/contributions/1161/attachments/942/1851/lpc-printing-ci-2022.pdf), [Video](https://www.youtube.com/watch?v=c--Uki7cvGE))
 
 Here you can see what we already have in terms of CI, and what is missing ...
 
@@ -593,7 +593,7 @@ Desired knowledge: C, Shell, PAPPL, CUPS, CI
 
 Code License: Apache 2.0
 
-=====cups-filters: Create OCR filter to deliver scans as searchable PDFs=====
+### cups-filters: Create OCR filter to deliver scans as searchable PDFs
 
 1 contributor medium-size (175 hrs), Level of difficulty: Intermediate
 
@@ -603,10 +603,10 @@ Now such PDF files are simply raster images in a PDF frame, not high-level graph
 
 Ghostscript has a new "pdfocr8" device with which Ghostscript takes raster graphics PDFs (or PostScript files) as input, applies OCR (Optical Character Recognition) to the raster image, and creates a PDF which contains the raster image to visually show the scan but adds data about the contained text and where it is located, so that you can find text with the search facility of a PDF viewer.
 
-Here the contributor's task is to write a filter function (or extend the ghostscript() filter function) to make the "pdfocr8" output device of Ghostscript being used so that a searchable PDF is obtained. 
+Here the contributor's task is to write a filter function (or extend the `cfFilterGhostscript()` filter function) to make the "pdfocr8" output device of Ghostscript being used so that a searchable PDF is obtained. 
 
 Mentors: Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Sahil Arora (sahilarora dot 535 at gmail dot com), Dheeraj Yadav (dhirajyadav135 at gmail dot com), TBD
 
-Desired knowledge: %%C/C++%%, CUPS
+Desired knowledge: C/C++, CUPS
 
 Code License: Apache 2.0
