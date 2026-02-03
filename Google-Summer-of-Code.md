@@ -18,7 +18,7 @@ Full [timeline](https://developers.google.com/open-source/gsoc/timeline)
 
 **Note:** Many of the links come from Google Summer of Code programs of the past. Therefore if you read the word "student", consider this as "contributor". No proof of enrollment at college or university is required (at least for those who enter as free-software newcomer).
 
-  * Read the [GSoC Manual](https://google.github.io/gsocguides/student/|GSoC Manual), the [timeline](https://developers.google.com/open-source/gsoc/timeline), and [GSoC FAQs](https://developers.google.com/open-source/gsoc/faq)
+  * Read the [GSoC Manual](https://google.github.io/gsocguides/student/), the [timeline](https://developers.google.com/open-source/gsoc/timeline), and [GSoC FAQs](https://developers.google.com/open-source/gsoc/faq)
   * On your application be sure to mention which of the listed Linux Foundation workgroups and, if applicable which of their listed project ideas you are applying for. If you are suggesting your own idea be sure to clarify that.
   * Follow the scheme of our [[contributor application template|contributor-application-template]].
   * Follow the [DOs and DON'Ts](http://google-opensource.blogspot.com/2011/03/dos-and-donts-of-google-summer-of-code.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+GoogleOpenSourceBlog+%28Google+Open+Source+Blog%29) for contributors.
