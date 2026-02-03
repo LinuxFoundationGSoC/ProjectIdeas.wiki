@@ -35,12 +35,12 @@ Before applying, please have a look at the page(s) of the desired workgroup(s) l
 The Linux Foundation sponsors development in different areas. Each area has a set number of GSoC projects available for 2025 as suggested projects which you can apply for and they are also open for your project suggestion.
 
   * [[OpenPrinting|GSoC-2026-OpenPrinting]]
-  * [[Automotive Grade Linux (AGL)|2026-gsoc-agl]]
-  * [[IIO driver|2026-gsoc-iio-driver]]
-  * [[Device tree bindings conversions|2026-device-tree-bindings]]
-  * [[Automating Linux kernel workflows|2026-gsoc-kworkflow]]
-  * [[Zephyr|2026-gsoc-Zephyr]]
-  * [[SPDx|2026-gsoc-spdx]]
+  * [[Automotive Grade Linux (AGL)|GSoC-2026-AGL]]
+  * [[IIO driver|GSoC-2026-IIO-Driver]]
+  * [[Device tree bindings conversions|GSoC-2026-Device-Tree-Bindings]]
+  * [[Automating Linux kernel workflows|GSoC-2026-kworkflow]]
+  * [[Zephyr|GSoC-2026-Zephyr]]
+  * [[SPDx|GSoC-2026-SPDx]]
 
 ## Our source code repositories
 
