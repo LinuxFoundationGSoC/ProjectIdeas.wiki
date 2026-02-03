@@ -91,7 +91,7 @@ So we are going to replace SANE in the role of an interface between scanning use
 
 Work on extending the Printer Application framework [PAPPL](https://github.com/michaelrsweet/pappl/) has already been started in GSoC [2021](https://github.com/Bhavna2020/GSoC-2021) and continued in GSoC [2022](https://gist.github.com/Rishabh-792/b1a2960b7e0e3d2bd3a5f4db3d260fc0), [2023](https://dev.to/kappuccino111/sandboxing-scanners-a-leap-into-the-driverless-realm-gsoc-23-report-3eci), and [2024](https://dev.to/kappuccino111/pappl-scan-api-bridging-gsoc-2024-project-report-2hoc).
 
-====Desktop Integration====
+### Desktop Integration
 
 Most print jobs are created from desktop applications. Users create printable documents with applications like LibreOffice or GIMP, they receive documents by e-mail, want to print web content which they see in their browsers, ... Therefore working support for printing in desktop environments is essentially important.
 
@@ -103,7 +103,7 @@ Up to CUPS 2.x a print destination was defined by a CUPS queue, defined in the p
 
 This is not needed any more for modern, driverless IPP printers and CUPS has already started to support them explicitly in the 2.x generation. For the New Architecture a print destination is an IPP print service, advertised via DNS-SD and all needed information to print on it can be retrieved by IPP.
 
-For print dialogs we separate the GUI and the communication with CUPS into separate frontend (print dialog) and backend (CUPS communication) using the [[https://openprinting.github.io/achievements/#common-print-dialog-backends|Common Print Dialog Backends]]. So the CUPS backend is maintained by OpenPrinting, as CUPS itself, meaning that it will always keep pace with the development of CUPS, and changes in CUPS, like the New Architecture, will go into it right away. By this we only need to take care that all existing print dialogs (GNOME/GTK, KDE/Qt, Mozilla (Firefox/Thunderbird), Chromium Browser, LibreOffice) get CPDB support.
+For print dialogs we separate the GUI and the communication with CUPS into separate frontend (print dialog) and backend (CUPS communication) using the [Common Print Dialog Backends](https://openprinting.github.io/achievements/#common-print-dialog-backends). So the CUPS backend is maintained by OpenPrinting, as CUPS itself, meaning that it will always keep pace with the development of CUPS, and changes in CUPS, like the New Architecture, will go into it right away. By this we only need to take care that all existing print dialogs (GNOME/GTK, KDE/Qt, Mozilla (Firefox/Thunderbird), Chromium Browser, LibreOffice) get CPDB support.
 
 Printer setup tools (GNOME Control Center, KDE Settings, system-config-printer) need to list IPP print destinations on their main view, and give appropriate configuration options on them to the user, especially a button to quickly open the web admin interface, also the destinations should get listed in logical groups, to have printing and fax out of a multi-function device together, or the printers supported by the same Printer Application.
 
@@ -111,52 +111,52 @@ Also the "Add Printer" part of the printer setup tools still makes sense. It has
 
 Actually we will not remove the old functionality from the printer setup tools and replace it by the new one. Instead, we add the new functionality so that the tool works with any CUPS version, and in the case of CUPS 2.x they will then handle both permanent CUPS queues with PPD files and IPP print destinations which CUPS can print on without needing to create a queue. This way distributions will be able to switch to CUPS 3.x at any time and no synchronous switch of both CUPS and the printer setup tool(s) is required.
 
-Parts of this work got already done, especially most of the "Printers" module in GNOME Control Center by Mohit Verma during GSoC [[https://github.com/vermamohit13/GSOC_2022_Summary|2022]] and [[https://github.com/vermamohit13/GSOC-2023|2023]] and by Kaushik Vishwakarma in GSoC [[https://medium.com/@kaushik.vishwakarma2003/gsoc-2024-thelinuxfoundation-journey-07e24d7e9be9|2024]] and [[https://medium.com/@kaushik.vishwakarma2003/gsoc-2025-thelinuxfoundation-advancing-printer-management-in-gnome-control-center-c36a1ce8ae07|2025]], CPDB support in the GTK print dialog and most of the CPDB support in the Qt print dialog by Gaurav Guleria in GSoC [[https://github.com/TinyTrebuchet/gsoc22/|2022]], CPDB support for the print dialog of the Chromium Browser by Kushagra Sharma in GSoC [[https://github.com/kushagra20251/GSoC/|2023]], for the Mozilla (Thunderbird and Firefox) print dialog also by Kushagra Sharma in GSoC [[https://github.com/kushagra20251/GSoC24|2024]], and for the LibreOffice print dialog by Biswadeep Purkayastha in GSoC [[https://medium.com/@bpdps95/providing-cpdb-support-for-the-libreoffice-print-dialog-my-gsoc-journey-e46f72d5a61c|2024]]. Biswadeep and his mentor, Michael Weghorn also contributed a lot to [[https://openprinting.github.io/OpenPrinting-News-July-2024/#pull-requests|CPDB itself]]. In addition, Tarun Srivastava has worked on the KDE Print Manager, first [[https://openprinting.github.io/OpenPrinting-News-June-2024/#kde-print-manager|as a volunteer]], and later [[https://github.com/Lord-Morpheus/GSOC-2025?tab=readme-ov-file#google-summer-of-code-2025---project-summary|as GSoC 2025 project]].
+Parts of this work got already done, especially most of the "Printers" module in GNOME Control Center by Mohit Verma during GSoC [2022](https://github.com/vermamohit13/GSOC_2022_Summary) and [2023](https://github.com/vermamohit13/GSOC-2023) and by Kaushik Vishwakarma in GSoC [2024](https://medium.com/@kaushik.vishwakarma2003/gsoc-2024-thelinuxfoundation-journey-07e24d7e9be9) and [2025](https://medium.com/@kaushik.vishwakarma2003/gsoc-2025-thelinuxfoundation-advancing-printer-management-in-gnome-control-center-c36a1ce8ae07), CPDB support in the GTK print dialog and most of the CPDB support in the Qt print dialog by Gaurav Guleria in GSoC [2022](https://github.com/TinyTrebuchet/gsoc22/), CPDB support for the print dialog of the Chromium Browser by Kushagra Sharma in GSoC [2023](https://github.com/kushagra20251/GSoC/), for the Mozilla (Thunderbird and Firefox) print dialog also by Kushagra Sharma in GSoC [2024](https://github.com/kushagra20251/GSoC24), and for the LibreOffice print dialog by Biswadeep Purkayastha in GSoC [2024](https://medium.com/@bpdps95/providing-cpdb-support-for-the-libreoffice-print-dialog-my-gsoc-journey-e46f72d5a61c). Biswadeep and his mentor, Michael Weghorn also contributed a lot to [CPDB itself](https://openprinting.github.io/OpenPrinting-News-July-2024/#pull-requests). In addition, Tarun Srivastava has worked on the KDE Print Manager, first [as a volunteer](https://openprinting.github.io/OpenPrinting-News-June-2024/#kde-print-manager), and later [as GSoC 2025 project](https://github.com/Lord-Morpheus/GSOC-2025?tab=readme-ov-file#google-summer-of-code-2025---project-summary).
 
-For a smooth transition to CUPS 3.x in all distributions we need to add support for the New Architecture in **all** desktop environments and **all** applications. Especially if we want to switch Ubuntu to CUPS 3.x we cannot only take GNOME into account, as the core of the Ubuntu distribution is also used by the 10 official, community-maintained flavors which cover a wide range of desktops. Therefore we were [[https://openprinting.github.io/OpenPrinting-News-August-2023/#the-cups-snap-not-in-ubuntu-2310|not able to switch Ubuntu 23.10 to use the CUPS Snap]].
+For a smooth transition to CUPS 3.x in all distributions we need to add support for the New Architecture in **all** desktop environments and **all** applications. Especially if we want to switch Ubuntu to CUPS 3.x we cannot only take GNOME into account, as the core of the Ubuntu distribution is also used by the 10 official, community-maintained flavors which cover a wide range of desktops. Therefore we were [not able to switch Ubuntu 23.10 to use the CUPS Snap](https://openprinting.github.io/OpenPrinting-News-August-2023/#the-cups-snap-not-in-ubuntu-2310).
 
-====What else we are currently doing at OpenPrinting====
+### What else we are currently doing at OpenPrinting
 
 Besides the above-mentioned, most user-facing subject matters we are doing a lot of other, more internal but not less important tasks.
 
 Naturally we are developing and maintaining CUPS and cups-filters, IPP-over-USB, and other parts of the printing stack.
 
-We also provide support for various [[https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/#sandboxed-distribution-independent-packaging-and-immutable-distributions|packaging methods]], especially for modern, immutable OS distributions, as Snap, OCI Containers (Docker, podman, ...) and also want to introduce packaging for cloud-native environments.
+We also provide support for various [packaging methods](https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/#sandboxed-distribution-independent-packaging-and-immutable-distributions), especially for modern, immutable OS distributions, as Snap, OCI Containers (Docker, podman, ...) and also want to introduce packaging for cloud-native environments.
 
-Especially important is [[https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/#testing-reliability-and-security|reliability and security]]. So we do automated, preventive measures to find bugs, first CI testing triggered by each commit or pull request, building on different hardware platforms, applying static analysis and running test programs, and second, fuzz testing, meaning applying randomized input to the software and looking for crashes, hangs, and errors. This way we find regressions, vulnerabilities, and other problems already before release.
+Especially important is [reliability and security](https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/#testing-reliability-and-security). So we do automated, preventive measures to find bugs, first CI testing triggered by each commit or pull request, building on different hardware platforms, applying static analysis and running test programs, and second, fuzz testing, meaning applying randomized input to the software and looking for crashes, hangs, and errors. This way we find regressions, vulnerabilities, and other problems already before release.
 
 We are also developing testing methods to analyze the output quality and printer compatibility, especially a simulation of a multi-function device, not only one fulfilling all standards perfectly but also with the quirks of given real hardware printers, and we develop visual analysis of print output. A long-term goal is also to add these methods to CI and fuzzing.
 
-And last but not least, we do not stop in the comfort zone of Linux on PC hardware, but go beyond this. Currently we also work on [[https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/#going-beyond-the-usual-pc-and-server-architecture|Linux on RISC-V and Zephyr on IoT platforms]].
+And last but not least, we do not stop in the comfort zone of Linux on PC hardware, but go beyond this. Currently we also work on [Linux on RISC-V and Zephyr on IoT platforms](https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/#going-beyond-the-usual-pc-and-server-architecture).
 
-See more in-depth information about this in our recent [[https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/|25-years blog post]].
+See more in-depth information about this in our recent [25-years blog post](https://openprinting.github.io/OpenPrinting-News-25-years-of-working-full-time-for-printing-with-free-open-source-software/).
 
-====Our projects and repositories====
+### Our projects and repositories
 
 Our work principally happens in the following projects:
 
-  * [[https://openprinting.github.io/cups/|CUPS]] - The standard printing environment for Linux and other POSIX-style operating systems
-  * [[https://openprinting.github.io/cups/cups3.html|CUPS 3.x]] - The standard printing environment for Linux and other POSIX-style operating systems, third generation - The New Architecture
-  * [[https://github.com/OpenPrinting/libcupsfilters/|libcupsfilters]] - Library with everything for converting, rendering, and formatting printable content, ... For Printer Applications and print filters (cups-filters)
-  * [[https://github.com/OpenPrinting/cups-filters/|cups-filters]] - filters, backends, cups-browsed, ... - Everything which CUPS needs to be used on non-Mac systems
-  * [[https://github.com/OpenPrinting/cups-snap/|CUPS Snap]] - Snap package of CUPS, for printing in all-Snap OS distributions ([[https://snapcraft.io/cups|in the Snap Store]])
-  * [[https://github.com/michaelrsweet/pappl/|PAPPL]] - Printer Application Framework - Library for Printer/Scanner Applications
-  * [[https://github.com/OpenPrinting/pappl-retrofit/|pappl-retrofit]] - PPD/Classic CUPS driver retro-fit Printer Application Library
-  * [[https://github.com/OpenPrinting/ps-printer-app/|PostScript Printer Application]] - Printer Application for PostScript Printers ([[https://snapcraft.io/ps-printer-app|in the Snap Store]])
-  * [[https://github.com/OpenPrinting/ghostscript-printer-app/|Ghostscript Printer Application]] - Printer Application for printers using Ghostscript (and many other) drivers ([[https://snapcraft.io/ghostscript-printer-app|in the Snap Store]])
-  * [[https://github.com/OpenPrinting/hplip-printer-app/|HPLIP Printer Application]] - Printer Application for most HP Printers ([[https://snapcraft.io/hplip-printer-app|in the Snap Store]])
-  * [[https://github.com/OpenPrinting/gutenprint-printer-app/|Gutenprint Printer Application]] - Printer Application for high-quality printing on Epson, Canon, and other inkjets and on many dye-sublimation printers ([[https://snapcraft.io/gutenprint-printer-app|in the Snap Store]])
-  * [[https://github.com/michaelrsweet/lprint/|LPrint]] - Printer Application for label printers ([[https://snapcraft.io/lprint|in the Snap Store]])
-  * [[https://github.com/alexpevzner/sane-airscan/|sane-airscan]] - The "airscan" SANE backend, supports driverless eSCL and WSD scanning, IPP Scan support is planned
-  * [[https://github.com/OpenPrinting/ipp-usb/|ipp-usb]] - IPP-over-USB - Support for driverless printing via USB ([[https://snapcraft.io/ipp-usb|in the Snap Store]])
-  * [[https://github.com/OpenPrinting/cpdb-libs|Common Print Dialog Backends Libraries]] - Libraries implementing the Common Print Dialog Backends (CPDB) concept
-  * [[https://github.com/OpenPrinting/cpdb-backend-cups|Common Print Dialog Backends CUPS Backend]] - Backend to print with CUPS from all CPDB-supporting print dialogs
+  * [CUPS](https://openprinting.github.io/cups/) - The standard printing environment for Linux and other POSIX-style operating systems
+  * [CUPS 3.x](https://openprinting.github.io/cups/cups3.html) - The standard printing environment for Linux and other POSIX-style operating systems, third generation - The New Architecture
+  * [libcupsfilters](https://github.com/OpenPrinting/libcupsfilters/) - Library with everything for converting, rendering, and formatting printable content, ... For Printer Applications and print filters (cups-filters)
+  * [cups-filters](https://github.com/OpenPrinting/cups-filters/) - filters, backends, cups-browsed, ... - Everything which CUPS needs to be used on non-Mac systems
+  * [CUPS Snap](https://github.com/OpenPrinting/cups-snap/) - Snap package of CUPS, for printing in all-Snap OS distributions ([in the Snap Store](https://snapcraft.io/cups))
+  * [PAPPL](https://github.com/michaelrsweet/pappl/) - Printer Application Framework - Library for Printer/Scanner Applications
+  * [pappl-retrofit](https://github.com/OpenPrinting/pappl-retrofit/) - PPD/Classic CUPS driver retro-fit Printer Application Library
+  * [PostScript Printer Application](https://github.com/OpenPrinting/ps-printer-app/) - Printer Application for PostScript Printers ([in the Snap Store](https://snapcraft.io/ps-printer-app))
+  * [Ghostscript Printer Application](https://github.com/OpenPrinting/ghostscript-printer-app/) - Printer Application for printers using Ghostscript (and many other) drivers ([in the Snap Store](https://snapcraft.io/ghostscript-printer-app))
+  * [HPLIP Printer Application](https://github.com/OpenPrinting/hplip-printer-app/) - Printer Application for most HP Printers ([in the Snap Store](https://snapcraft.io/hplip-printer-app))
+  * [Gutenprint Printer Application](https://github.com/OpenPrinting/gutenprint-printer-app/) - Printer Application for high-quality printing on Epson, Canon, and other inkjets and on many dye-sublimation printers ([in the Snap Store](https://snapcraft.io/gutenprint-printer-app))
+  * [LPrint](https://github.com/michaelrsweet/lprint/) - Printer Application for label printers ([in the Snap Store](https://snapcraft.io/lprint))
+  * [sane-airscan](https://github.com/alexpevzner/sane-airscan/) - The "airscan" SANE backend, supports driverless eSCL and WSD scanning, IPP Scan support is planned
+  * [ipp-usb](https://github.com/OpenPrinting/ipp-usb/) - IPP-over-USB - Support for driverless printing via USB ([in the Snap Store](https://snapcraft.io/ipp-usb))
+  * [Common Print Dialog Backends Libraries](https://github.com/OpenPrinting/cpdb-libs) - Libraries implementing the Common Print Dialog Backends (CPDB) concept
+  * [Common Print Dialog Backends CUPS Backend](https://github.com/OpenPrinting/cpdb-backend-cups) - Backend to print with CUPS from all CPDB-supporting print dialogs
 
 See also
 
-  * [[https://openprinting.github.io/about-us/|All about OpenPrinting]] - How it started, what we achieved, and what we are doing
-  * [[https://openprinting.github.io/news/|OpenPrinting News and Events]] - Monthly news post, software releases, ...
-  * [[https://lore.kernel.org/printing-architecture/|OpenPrinting mailing list archive]] - Our recent discussions about the development of the printing architecture
+  * [All about OpenPrinting](https://openprinting.github.io/about-us/) - How it started, what we achieved, and what we are doing
+  * [OpenPrinting News and Events](https://openprinting.github.io/news/) - Monthly news post, software releases, ...
+  * [OpenPrinting mailing list archive](https://lore.kernel.org/printing-architecture/) - Our recent discussions about the development of the printing architecture
 
 ======Project Ideas======
 
