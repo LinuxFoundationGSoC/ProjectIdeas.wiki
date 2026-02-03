@@ -34,7 +34,7 @@ Before applying, please have a look at the page(s) of the desired workgroup(s) l
 
 The Linux Foundation sponsors development in different areas. Each area has a set number of GSoC projects available for 2025 as suggested projects which you can apply for and they are also open for your project suggestion.
 
-  * [[OpenPrinting|2026-gsoc-openprinting]]
+  * [[OpenPrinting|GSoC-2026-OpenPrinting]]
   * [[Automotive Grade Linux (AGL)|2026-gsoc-agl]]
   * [[IIO driver|2026-gsoc-iio-driver]]
   * [[Device tree bindings conversions|2026-device-tree-bindings]]
