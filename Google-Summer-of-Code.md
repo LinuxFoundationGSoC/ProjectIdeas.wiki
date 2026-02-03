@@ -8,9 +8,9 @@ The organizers of the GSoC are especially welcoming projects about **security** 
 
 ## Dates
 
-  * //February 19, 2026// - The accepted mentoring organizations will get announced
-  * //March 16, 2026// - Applications open for contributors
-  * //March 31, 2026// - Deadline for contributors to apply
+  * *February 19, 2026* - The accepted mentoring organizations will get announced
+  * *March 16, 2026* - Applications open for contributors
+  * *March 31, 2026* - Deadline for contributors to apply
 
 Full [timeline](https://developers.google.com/open-source/gsoc/timeline)
 
