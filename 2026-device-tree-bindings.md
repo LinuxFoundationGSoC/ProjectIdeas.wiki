@@ -1,0 +1,46 @@
+### Proposal 1: Convert device tree bindings to DT schema
+
+1 contributor medium-size (175hours)
+
+Level of difficulty: Intermediate
+
+Historically device tree bindings were written in plain `.txt` files. These files serve only as documentation but they cannot really be used to validate the syntax used in device tree files.
+
+In order to improve validation of dts files, Linux kernel switched to writing device tree bindings using [json-schema](https://www.kernel.org/doc/Documentation/devicetree/writing-schema.rst).
+
+The goal of the project is to convert as much `.txt` files into `.yaml` json-schema files. 
+
+```
+$ linux/Documentation/devicetree/bindings$ find . -name '*.txt' | wc -l
+1795
+```
+
+You can have a look at this [example](https://lore.kernel.org/lkml/20230211134755.86061-1-krzysztof.kozlowski@linaro.org/T/) of a conversion patch looks like.
+
+Before writing your proposal you need to:
+- Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
+- Write an email to project Mentor announcing your intention to work on the proposal.
+- Create a small patch that converts a device tree binding `.txt` file to `yaml`
+
+How to create a small patch?
+
+- clone the Linux kernel tree: <https://git.kernel.org/pub/scm/linux/kernel/git/robh/linux.git/>
+- look inside `Documentation/devicetree/bindings`
+  - start with small and simple `.txt` file and convert it to yaml
+  - discuss with your mentor about your chosen file and after that start working on the patch
+- Watch again the [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) and read about how to create your first [patch](http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/).
+- Review patch your mentor by email first and after that send it to community
+- Always verify your patch before submitting for review
+  - `make dt_binding_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
+  - `make dtbs_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
+  - `make DT_CHECKER_FLAGS=-m dt_binding_check`
+
+Desired knowledge: C, shell scripting, make, git
+
+Code license: GPL-2.0-only OR BSD-2-Clause
+
+The project is considered successful if the code is accepted into mainline Linux kernel tree. 
+
+Mentor:  Daniel Baluta <daniel.baluta@nxp.com>
+
+Mentor:  Simona Toaca <simona.toaca@nxp.com>
