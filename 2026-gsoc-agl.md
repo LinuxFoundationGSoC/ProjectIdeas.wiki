@@ -1,6 +1,6 @@
 # Google Summer of Code 2026: Automotive Grade Linux projects
 
-[[Main GSoC Linux Foundation page: How to apply, deadlines, other workgroups, ...|Google-Summer-of-Code]]
+[[Main GSoC Linux Foundation page: How to apply, deadlines, other workgroups, ...|Google-Summer-of-Code-2026]]
 
 ## Automotive Grade Linux Introduction
 What is Automotive Grade Linux?
