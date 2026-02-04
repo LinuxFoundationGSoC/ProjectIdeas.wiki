@@ -1,5 +1,7 @@
 # Google Summer of Code 2026: kworkflow
 
+**Unfortunately, we are not mentoring this year. Most probably we will come back in later editions of the GSoC.**
+
 [[Go back to the main GSoC Linux Foundation page|Google-Summer-of-Code-2026]]
 
 Repository: <https://github.com/kworkflow/kworkflow>
