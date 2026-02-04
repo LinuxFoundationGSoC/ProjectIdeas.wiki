@@ -35,7 +35,7 @@ The link below is a set of activities you must complete before applying for this
 
 [First time in the Linux kernel development and kworkflow? Then, start your journey here :)](https://github.com/kworkflow/kworkflow/discussions/476)
 
-**TO BE UPDATED**
+**Project ideas from 2025, we are not mentoring in 2026**
 
 ## Project Idea: patch-hub v.1.0.0
 
