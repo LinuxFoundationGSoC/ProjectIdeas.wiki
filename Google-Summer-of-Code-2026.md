@@ -38,7 +38,6 @@ The Linux Foundation sponsors development in different areas. Each area has a se
   * [[Automotive Grade Linux (AGL)|GSoC-2026-AGL]]
   * [[IIO driver|GSoC-2026-IIO-Driver]]
   * [[Device tree bindings conversions|GSoC-2026-Device-Tree-Bindings]]
-  * [[Automating Linux kernel workflows|GSoC-2026-kworkflow]]
   * [[Zephyr|GSoC-2026-Zephyr]]
   * [[SPDx|GSoC-2026-SPDx]]
 
