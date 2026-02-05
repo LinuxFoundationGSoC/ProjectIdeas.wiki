@@ -57,80 +57,27 @@ specification](https://github.com/spdx/using)
 
 ## Ideas for 2026 Projects
 
-**TO BE UPDATED**
+**SBOM conformance checker for OpenChain AI SBOM**
 
-**SBOM Conformance Checker**
- 
-Create a web accessible tool for validating SPDX 3.0 documents.
- 
+Updating a web accessible tool for validating SPDX 3.0 and 3.1 documents
+and their conformity of AI supply chain standards.
+
+An online tool which allows the uploading, parsing, and validation of
+SPDX 3.0 and 3.1 would provide immediate benefit to the SPDX community.
+There is no specific programming language requirement, but there is an existing
+Java and Python libraries which could be used in the project.
+Some of the technical challenges for this project include having to handle long
+running operations and implementing a very robust parser implementation able to
+handle any input. The project can already handle SPDX 3.0 JSON format.
+
 Size: Medium (175 hours)
 
-Level of Difficulty: Hard
+Level of difficulty: Hard
 
-Skills Needed:
-  * Software development skills for Web based applications
-  * Good user interface design skills
-  * Understanding of SBOM conformance and related standards/regulations such
-has CISA Common Software Bill of Materials or EU AI Act
+Skills needed:
+  * Software engineering knowledge
+  * Software development skills for web-based applications
+  * General understanding of Software Bill of Materials (SBOM)
+  * Awareness of SBOM conformance and related standards/regulations such as CISA SBOM Minimum Elements and OpenChain AI SBOM Compliance Manage Guide for the Supply Chain
 
-Background Information:
-
-An online form which allows the uploading, parsing, and validation of SPDX
-3.0 would provide immediate benefit to the SPDX community. There is no
-specific programming language requirement, but there is an existing Java and
-Python libraries which could be used in the project.
-Some of the technical challenges for this project include having to handle
-long running operations and implementing a very robust parser implementation
-able to handle any input.
-
-Available Mentors: John Speed Meyers, Gary O'Neall (gary at sourceauditor
-dot com)
-
-
-**Enhancing the Functionality of spdx-license-diff**
- 
-The [spdx-license-diff](https://github.com/spdx/spdx-license-diff) tool is a JavaScript-based web browser plugin that enables users to easily compare license text on a website with the contents of all licenses on the [SPDX License List](https://spdx.org/licenses/), generating percentage matches and differences.
-
-spdx-license-diff requires updates to enable it to continue working with newer versions of Firefox and Chrome -- see <https://github.com/spdx/spdx-license-diff/issues/121> and <https://github.com/spdx/spdx-license-diff/issues/122> for example. 
-
-There are also several areas where its functionality could be extended, such as:
-- More fully implementing the [SPDX License List Matching](https://spdx.github.io/spdx-spec/v3.0.1/annexes/license-matching-guidelines-and-templates/) Guidelines when performing matches
-- Indicating which of several “alt” options for regular expressions is matched
-- Other usability and functionality improvements
- 
-Size: Medium (175 hours)
-
-Level of Difficulty: Medium
-
-Skills Needed:
-- Software development skills for Browser extensions
-- Good user interface design skills
-- Proficient in Javascript
-
-Available Mentors: Vedant Jolly (vedantjolly2001 at gmail dot com), Rohit Lodha(rohit.lodhartg at gmail dot com), Gary O'Neall (gary at sourceauditor dot com)
-
-**Revamping and Enhancing the License List Website**
-
-The [SPDX License List website](https://spdx.org/licenses/) is generated via the [License List Publisher](https://github.com/spdx/LicenseListPublisher] tool and populated from the [SPDX License List XML](https://github.com/spdx/license-list-XML/tree/main) files. The Publisher tool is written in Java.
-
-The website could use some updates to its appearance and functionality to make it more modern and improve usefulness and accessibility such as:
-
-- Filtering on the table of contents pages for more quickly finding licenses. Currently, there is JavaScript for sorting the different columns, but no other option to search or find licenses other than scrolling. 
-- Possibly a more advanced search option to enable searching on a specific text phrase, which would likely be implemented in the Python-based [SPDX Online Tools](https://tools.spdx.org/app/)
-- Edits to the license page templates (HTML) to make visible the OSI and FSF approved data, and link to the license-list-xml GitHub location
-- Improve readability and accessibility for displaying regular expressions corresponding to “alt text” sections (e.g. the red text in each license page).
-- Consider user accessibility. 
-- Consider mobile view and page responsiveness.
-- Design improvements and recommendations overall
- 
-Size: Medium (175 hours)
-
-Level of Difficulty: Medium
-
-Skills Needed:
-- Software development skills for Web based applications
-- Good user interface design skills
-- Proficient in Java
-
-Available Mentors: Rohit Lodha(rohit.lodhartg at gmail dot com), Vedant Jolly (vedantjolly2001 at gmail dot com), Gary O'Neall (gary at sourceauditor
-dot com)
+Available Mentors: Arthit Suriyawongkul (arthit at gmail dot com), John Speed Meyers (john dot speed dot meyers at alumni dot tufts dot edu)
