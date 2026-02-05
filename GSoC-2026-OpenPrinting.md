@@ -463,32 +463,42 @@ However, it still contains some errors. For example:
 
 1. Job Template/stitching/stitching-method(extension): Broken syntax.
 
-> Currently: type2 keyword] (note the stray ']' character at the end)
-> Correct: type2 keyword
+```
+Currently: type2 keyword] (note the stray ']' character at the end)
+Correct: type2 keyword
+```
 
 2. System Status/system-config-changes: Broken syntax.
 
-> Currently: integer:0:MAX
-> Correct: integer(0:MAX)
+```
+Currently: integer:0:MAX
+Correct: integer(0:MAX)
+```
 
 3. Operation/client-patches: Unnecessary apostrophes in syntax.
 
-> Currently: text(255) | 'no-value'
-> Correct: text(255) | no-value
+```
+Currently: text(255) | 'no-value'
+Correct: text(255) | no-value
+```
 
 4. Document Status/imposition-template-actual: Missing parentheses in syntax.
 
-> Currently: 1setOf type2 keyword | name
-> Correct: 1setOf type2 (keyword | name)
+```
+Currently: 1setOf type2 keyword | name
+Correct: 1setOf type2 (keyword | name)
+```
 
 5. Job Status/force-front-side-actual: Duplicated 1setOf keyword.
 
-> Currently: 1setOf (1setOf integer(1:MAX))
-> Correct: 1setOf integer(1:MAX)
+```
+Currently: 1setOf (1setOf integer(1:MAX))
+Correct: 1setOf integer(1:MAX)
+```
 
-Note 1: 1setOf cannot be nested.
+Note 1: `1setOf` cannot be nested.
 
-Note 2: The same error exists in the PWG-5100.8.pdf standard document.
+Note 2: The same error exists in the `PWG-5100.8.pdf` standard document.
 
 6. Job Template/job-accounting-sheets(deprecated): Missing member definitions.
 
