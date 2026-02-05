@@ -76,34 +76,28 @@ The final result will be a maintained, reproducible reference implementation dem
   * Zephyr PR: https://github.com/zephyrproject-rtos/zephyr/pull/96657
   * Linux application for audio capture: https://github.com/thong-phn/gsoc2025-linux-app
 
-#### Project 2: Port CUPS and Printer Applications to Zephyr
+#### Project 2: Porting OpenPrinting Software to Zephyr
 
 *1 contributor full-size (350 hours)*
 
 *Level of difficulty*: Intermediate
 
-Probably many of you have already thought about that one can take an SBC, install Linux and [CUPS](https://openprinting.github.io/cups) or a Printer Application on it, and connect this to an old printer which is still mechanically perfect but needs a driver which is not available any more for some operating systems. Suddenly the printer turns into a modern, driverless IPP printer which can be used with any operating system.
+As printers move further toward driverless IPP Everywhere printing, OpenPrinting’s printing software stands at the forefront of this movement, enabling various driverless print servers. However, for such a print server to be integrated directly within and/or sold with a printer while keeping costs low, a suitable low-power, low-form-factor platform to run the server is needed. This places the system in the realm of embedded systems, where real-time operating systems (RTOSes) are preferred for their reliability for time-critical tasks. However, full-fledged print servers are currently only supported on general-purpose operating systems (GPOSes) such as Linux, which many embedded microcontroller and some system-on-chip (SoC)-based platforms do not support.
 
-But it is a little awkward having a little box dangling behind the printer which also occupies a power outlet. Also one can perhaps also make use of much cheaper SBC.
+This project aims to address this issue by continuing the porting of the OpenPrinting printing stack, including libraries like libcups and parts of PAPPL, as well as applications such as PAPPL and CUPS, to Zephyr, a major open-source RTOS. Furthermore, details on hardware requirements, IPP-over-USB communication with printers, and software changes should be investigated.
 
-Imagine you could buy a tiny board for a few dollars and put it somewhere inside the printer and grab its power from the printer's power supply.
-
-Such tiny boards are often not powerful enough to run Linux, but there is also the much more lightweight [Zephyr](https://www.zephyrproject.org/) operating system. This is a system for IoT applications on low-footprint hardware.
-
-And this scenario does not only serve for cheap DIY solutions to save old printers, it also can be a base for cost-effective printer firmware development.
-
-This project is about investigating whether one could run the components of the free software printing stack, as [CUPS](https://openprinting.github.io/cups), [PAPPL](https://github.com/michaelrsweet/pappl/), [libcupsfilters](https://github.com/OpenPrinting/libcupsfilters), ... under the Zephyr operating system, and actually let this tiny print server execute printer drivers and print on legacy printers. Also the handling of print data and the need of resources here needs to be investigated. Can we hold several pages? Can we use [Ghostscript](https://ghostscript.com/)? Or do we have to stream raster print data from the client to the printer?
-
-Most desirable is to do this with PAPPL (Printer APPlication Library), as it is designed to emulate a driverless IPP printer in software, including the so-called "Gadget" mode to appear as an IPP-over-USB device when connecting the power supply USB port of the SBC with the client computer's USB.
+This project is the continuation of [Hubert Guan's GSoC 2025 project](https://hubertyguan.github.io/GSoC-2025/posts/final/).
 
 Code License: Apache 2.0, MIT (licenses of the OpenPrinting projects)
 
 **Skills Required:**
-- C/C++ programming 
-- Embedded systems and real-time operating systems (Zephyr)
+- C/C++ programming (Rust is also desirable) 
+- Embedded systems and real-time operating systems (especially Zephyr)
 - Familiarity with version control systems (e.g., Git)
+- Familiarity with networking concepts, especially DNSSD and TLS, is recommended
 
 **Mentors:**
-- Till Kamppeter <till@linux.com> (Project lead [OpenPrinting](https://www.openprinting.org/))
+- Hubert Guan <hubertyguan@gmail.com>
 - Iuliana Prodan <iuliana.prodan@nxp.com>
+- Till Kamppeter <till@linux.com> (Project lead [[https://www.openprinting.org/|OpenPrinting]])
 - Zephyr Developers TBD
