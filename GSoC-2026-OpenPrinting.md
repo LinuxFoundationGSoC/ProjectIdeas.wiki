@@ -30,8 +30,8 @@ The participation of the Linux Foundation in the Google Summer of Code is organi
 
 ### Videos/Podcasts
 
-  * [The Tech’o’Space Podcast: Linux Leadership Without Borders: Global Open Source Impact, Part 1](https://www.youtube.com/watch?v=_hwDGmlnTCM)
-  * [The Tech’o’Space Podcast: Linux Leadership Without Borders: Global Open Source Impact, Part 2](https://www.youtube.com/watch?v=AkLvTI2CPFk)
+  * [Tech’o’Space: Linux Leadership Without Borders: Global Open Source Impact, Part 1](https://www.youtube.com/watch?v=_hwDGmlnTCM)
+  * [Tech’o’Space: Linux Leadership Without Borders: Global Open Source Impact, Part 2](https://www.youtube.com/watch?v=AkLvTI2CPFk)
   * [Tech over Tea: The Man Making Printers Work On Linux: Till Kamppeter](https://www.youtube.com/watch?v=X8NoAXgGIP8)
   * [Destination Linux: Till Kamppeter and Michael Sweet about the history of OpenPrinting](https://youtu.be/CLEMiM0L2Jk)
   * [Ubuntu Indaba: Till Kamppeter and Michael Sweet about the New Architecture](https://www.youtube.com/watch?v=P22DOu_ahBo)
