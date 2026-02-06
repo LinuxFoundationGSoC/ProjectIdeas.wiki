@@ -99,5 +99,6 @@ Code License: Apache 2.0, MIT (licenses of the OpenPrinting projects)
 **Mentors:**
 - Hubert Guan <hubertyguan@gmail.com>
 - Iuliana Prodan <iuliana.prodan@nxp.com>
-- Till Kamppeter <till@linux.com> (Project lead [[https://www.openprinting.org/|OpenPrinting]])
+- Akarshan Kapoor <akarshankap@gmail.com>
+- Till Kamppeter <till@linux.com> (Organization lead [OpenPrinting](https://www.openprinting.org/))
 - Zephyr Developers TBD
