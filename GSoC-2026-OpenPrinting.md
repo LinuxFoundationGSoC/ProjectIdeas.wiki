@@ -567,7 +567,7 @@ This project will evaluate the existing containers, determine whether they alrea
   * Documentation for users and administrators​
   * Final project report​
 
-Mentors: Till Kamppeter, organization lead OpenPrinting (till at linux dot com), Mohammad Ali (aerabi at gmx dot de), Sonali Srivastava (srivastava dot sonali1 at gmail dot com), CNCF/cloud-native developers TBD
+Mentors: Kyle Yu (ydz627 at gmail dot com), Mohammad Ali (aerabi at gmx dot de), Sonali Srivastava (srivastava dot sonali1 at gmail dot com), Till Kamppeter, organization lead OpenPrinting (till at linux dot com), CNCF/cloud-native developers TBD
 
 Desired knowledge: Experience with containers and cloud-native technologies​, familiarity with Linux system services and daemons​​, basic understanding of CUPS/IPP (or willingness to learn)​, shell scripting and Git​, optional Kubernetes or container orchestration experience​, knowledge of immutable Linux distributions​, ​experience with container build tools​
 
