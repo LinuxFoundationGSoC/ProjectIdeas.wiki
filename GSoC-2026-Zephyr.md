@@ -76,7 +76,52 @@ The final result will be a maintained, reproducible reference implementation dem
   * Zephyr PR: https://github.com/zephyrproject-rtos/zephyr/pull/96657
   * Linux application for audio capture: https://github.com/thong-phn/gsoc2025-linux-app
 
-#### Project 2: Porting OpenPrinting Software to Zephyr
+#### Project 2: Real-Time Audio Capture and Playback Pipeline for Zephyr with Optional ML Integration
+
+*1 contributor medium-size (175 hours)*
+
+*Level of difficulty*: Intermediate
+
+Audio support is increasingly important for embedded systems, but Zephyr currently lacks a comprehensive reference sample demonstrating a full real-time audio pipeline: capturing audio from microphones or host systems, buffering and processing it safely in real time, optionally performing on-device machine learning inference, and playing audio back through speakers or codecs.
+
+This project proposes to design and upstream a new Zephyr sample application that focuses on building a robust, reusable real-time audio framework. The sample should support audio capture from on-board microphones (PDM/I2S/ADC) and optionally from a Linux host over USB or other transports, handle buffering and synchronization correctly, and demonstrate playback through an audio output device.
+
+As an application example, the pipeline may optionally include a lightweight embedded ML task (such as sound classification or keyword spotting) to show how developers can attach signal-processing and inference workloads to the audio stream. The ML component is not the main goal; the primary objective is a stable and well-documented real-time audio infrastructure usable by Zephyr developers.
+
+The end result should be a polished, upstreamed reference sample that developers can build upon for voice interfaces, acoustic sensing, streaming, and edge-AI workloads.
+
+**Expected Outcomes:**
+- A new Zephyr audio sample demonstrating:
+  - real-time audio capture
+  - buffering and synchronization
+  - playback to speakers or codecs
+- Support for at least one audio-capable development board
+- Optional embedded ML example consuming the audio stream
+- Documentation explaining the audio pipeline architecture
+- Tests or CI integration covering the build and core audio paths
+- One or more upstream pull requests accepted or in final review
+
+**Skills Required:**
+- Embedded C/C++
+- RTOS concepts (threads, DMA, interrupts)
+- Digital signal processing basics
+- Git and open-source workflows
+- Interest in audio systems or TinyML
+
+**Mentors:**
+- Iuliana Prodan <iuliana.prodan@nxp.com>
+- George Stefan <george.stefan@nxp.com>
+- Daniel Baluta <daniel.baluta@gmail.com>
+- Laurentiu Mihalcea <laurentiu.mihalcea@nxp.com>
+
+**Background / Reading:**
+- Zephyr RTOS: https://zephyrproject.org/
+- Zephyr GitHub repository: https://github.com/zephyrproject-rtos/zephyr
+- Zephyr audio, I2S, and PDM subsystems
+- USB device classes in Zephyr
+- TinyML overview: https://www.tinyml.org/
+
+#### Project 3: Porting OpenPrinting Software to Zephyr
 
 *1 contributor full-size (350 hours)*
 
