@@ -1,4 +1,4 @@
-# GSoC 2025: Sound Open Firmware project
+# GSoC 2026: Sound Open Firmware project
 
 [[Main GSoC Linux Foundation page: How to apply, deadlines, other workgroups, ...|Google-Summer-of-Code-2026]]
 
