@@ -147,3 +147,36 @@ Code License: Apache 2.0, MIT (licenses of the OpenPrinting projects)
 - Akarshan Kapoor <akarshankap@gmail.com>
 - Till Kamppeter <till@linux.com> (Organization lead [OpenPrinting](https://www.openprinting.org/))
 - Zephyr Developers TBD
+
+#### Project 4: Implement Missing Greybus Protocols in Zephyr
+
+*1 contributor medium-size (175 hours)*
+
+*Level of difficulty*: Intermediate
+
+[Greybus](https://docs.zephyrproject.org/latest/develop/manifest/external/greybus.html) provides a modular communication protocol that enables different hardware components. While Greybus-Zephyr module includes partial Greybus support, several important protocols are currently missing, limiting its usability in multimedia and modular embedded systems.
+
+This project aims to implement the Camera and Audio Greybus protocols in Zephyr. These protocols enable streaming and control of multimedia peripherals and are essential for expanding Zephyr’s support for modular and distributed embedded designs. The implementation will integrate cleanly with Zephyr’s device model and networking stack.
+
+If time permits, additional protocols such as SDIO, HID, USB, and Power Supply may also be implemented.
+
+Testing will be performed on:
+- [BeaglePlay](https://docs.zephyrproject.org/latest/boards/beagle/beagleplay/doc/index.html)
+- [BeagleConnect Freedom](https://docs.zephyrproject.org/latest/boards/beagle/beagleconnect_freedom/doc/index.html)
+
+Additionally, native simulator-based tests will be added to ensure maintainability and CI compatibility.
+
+This project will significantly strengthen Greybus support in Zephyr and improve its capabilities for multimedia-enabled modular systems.
+
+Code License: Apache 2.0 (Zephyr license)
+
+**Skills Required:**
+- Strong C programming
+- Embedded systems and RTOS concepts (especially Zephyr)
+- Basic understanding of UART and 6LoWPAN
+- Familiarity with networking concepts (TCP/IP)
+
+**Mentors:**
+- Ayush Singh <ayush@beagleboard.org>
+- Jason Kridner <jkridner@beagleboard.org>
+- Zephyr Developers TBD
