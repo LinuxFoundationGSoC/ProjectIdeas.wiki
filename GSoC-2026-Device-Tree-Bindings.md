@@ -41,6 +41,6 @@ Code license: GPL-2.0-only OR BSD-2-Clause
 
 The project is considered successful if the code is accepted into mainline Linux kernel tree. 
 
-Mentor:  Daniel Baluta <daniel.baluta@nxp.com>
-
-Mentor:  Simona Toaca <simona.toaca@nxp.com>
+Mentors:
+ * Daniel Baluta <daniel.baluta@nxp.com>
+ * Simona Toaca <simona.toaca@nxp.com>
