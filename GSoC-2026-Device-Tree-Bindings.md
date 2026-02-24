@@ -35,6 +35,17 @@ How to create a small patch?
   - `make dtbs_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
   - `make DT_CHECKER_FLAGS=-m dt_binding_check`
 
+## How to pick a good `txt` file to convert
+
+* Look for small files, with few properties to document
+* The file should document a `compatible` string that has a driver associated
+* e.g Let's say you want to convert Documentation/devicetree/bindings/hwmon/max6697.txt file. Pick one of the compatible strings that it documents and see if there is any driver using it.
+```
+$ cd linux/
+$ git grep maxim,max6581
+drivers/hwmon/max6697.c
+```
+
 Desired knowledge: C, shell scripting, make, git
 
 Code license: GPL-2.0-only OR BSD-2-Clause
