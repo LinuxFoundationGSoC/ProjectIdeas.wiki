@@ -12,7 +12,7 @@ The goal of the project is to convert as much `.txt` files into `.yaml` json-sch
 
 ```
 $ linux/Documentation/devicetree/bindings$ find . -name '*.txt' | wc -l
-1795
+825
 ```
 
 You can have a look at this [example](https://lore.kernel.org/lkml/20230211134755.86061-1-krzysztof.kozlowski@linaro.org/T/) of a conversion patch looks like.
