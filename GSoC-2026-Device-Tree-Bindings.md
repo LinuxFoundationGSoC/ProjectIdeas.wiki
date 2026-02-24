@@ -1,4 +1,4 @@
-### Proposal 1: Convert device tree bindings to DT schema
+## Proposal 1: Convert device tree bindings to DT schema
 
 1 contributor medium-size (175hours)
 
@@ -35,7 +35,7 @@ How to create a small patch?
   - `make dtbs_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
   - `make DT_CHECKER_FLAGS=-m dt_binding_check`
 
-## How to pick a good `txt` file to convert
+### How to pick a good `txt` file to convert
 
 * Look for small files, with few properties to document
 * The file should document a `compatible` string that has a driver associated
