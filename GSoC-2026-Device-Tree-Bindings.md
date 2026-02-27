@@ -18,9 +18,11 @@ $ linux/Documentation/devicetree/bindings$ find . -name '*.txt' | wc -l
 You can have a look at this [example](https://lore.kernel.org/lkml/20230211134755.86061-1-krzysztof.kozlowski@linaro.org/T/) of a conversion patch looks like.
 
 Before writing your proposal you need to:
-- Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
 - Write an email to project Mentor announcing your intention to work on the proposal.
+- Join #linux-imx IRC channel on libera.chat server and introduce yourself. You can use [irccloud] (https://www.irccloud.com/irc/libera.chat/channel/linux-imx) or any other IRC client.
+- Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
 - Create a small patch that converts a device tree binding `.txt` file to `yaml`
+- Before sending the patch to the community please do review it with mentors! 
 
 How to create a small patch?
 
