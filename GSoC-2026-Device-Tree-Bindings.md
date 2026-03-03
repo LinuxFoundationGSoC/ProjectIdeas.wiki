@@ -31,14 +31,18 @@ How to create a small patch?
 - clone the Linux kernel tree: `git clone git://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git`
 - watch Greg-KH [presentation](https://www.youtube.com/watch?v=LLBrBBImJt4) on how to submit a patch to the linux kernel
 
-### 1.Use static checkers to fix errors / warnings in linux/drivers/staging directory
+### 1.Use ./scripts/checkpatch.pl to fix coding style errors in linux/drivers/staging directory
 
 - Read about how to create your first [patch](http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/).
 - Use ```./scripts/checkpatch.pl``` to identify issues and fix them. Not all reports are valid please discuss with mentors.
 - Use: ```find ./drivers/staging/ -name '*.c' | xargs ./scripts/checkpatch.pl -f``` 
 - This will help you understand how to send patches to the Linux kernel and interact with the community
 
-### 2. Convert .txt file to yaml 
+### 2. Use sparse to fix static checker errors/warnings
+- Use make C=2 to identify issues and fix them. Not all reports are valid please discuss with the mentors
+- One simple warning to fix is ```warning: symbol XYZ was not declared. Should it be static?```. Fix this by making the function or variable static.
+
+### 3. Convert .txt file to yaml 
 
 - look inside `Documentation/devicetree/bindings`
   - start with small and simple `.txt` file and convert it to yaml
