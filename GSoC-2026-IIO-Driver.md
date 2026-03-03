@@ -34,7 +34,7 @@ The goal of the project is to provide support for ADE9113 chips within Linux whi
 
 We are also open to suggestions for different ADI's components. If no suggestions are made, or they are not suitable for a GSoC project, we will choose one component for the accepted student(s).
 
-Mentors: Marcelo Schmitt, Dragos Bogdan
+Mentors: Dragos Bogdan
 
 Code repository: <https://git.kernel.org/pub/scm/linux/kernel/git/jic23/iio.git/>
 
@@ -104,7 +104,6 @@ IRC: #linux-iio on OFTC
 
 Mentors:
 
-  * Marcelo Schmitt (marcelo dot schmitt at analog.com)
   * Dragos Bogdan (dragos dot bogdan at analog.com)
 
 Note: Email addresses are displayed in a non-strict format to protect recipients from spam bots. Please replace all occurrences of “ at ” and “ dot ” by “@” and “.” respectively. 
