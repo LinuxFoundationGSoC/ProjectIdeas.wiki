@@ -26,6 +26,8 @@ Before writing your proposal you need to:
 
 How to create a small patch?
 
+*** PLEASE FIRST REVIEW THE PATCHES WITH MENTORS BEFORE SENDING THEM TO THE LINUX KERNEL COMMUNITY***
+
 - clone the Linux kernel tree: `git clone git://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git`
 - look inside `Documentation/devicetree/bindings`
   - start with small and simple `.txt` file and convert it to yaml
