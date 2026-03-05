@@ -36,7 +36,6 @@ The Linux Foundation sponsors development in different areas. Each area has a se
 
   * [[OpenPrinting|GSoC-2026-OpenPrinting]]
   * [[Automotive Grade Linux (AGL)|GSoC-2026-AGL]]
-  * [[IIO driver|GSoC-2026-IIO-Driver]]
   * [[Sound Open Firmware (SOF)|GSoC-2026-Sound-Open-Firmware]]
   * [[Device tree bindings conversions|GSoC-2026-Device-Tree-Bindings]]
   * [[Zephyr|GSoC-2026-Zephyr]]
