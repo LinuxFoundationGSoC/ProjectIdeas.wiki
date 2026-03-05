@@ -2,6 +2,8 @@
 
 [[Main GSoC Linux Foundation page: How to apply, deadlines, other workgroups, ...|Google-Summer-of-Code-2026]]
 
+**The IIO Driver group is not mentoring this year. It is recommended to apply as GSoC contributor in the [[Device tree bindings conversions|GSoC-2026-Device-Tree-Bindings]] group instead.**
+
 ## Industrial I/O subsystem (IIO)
 
 The main purpose of the Industrial I/O subsystem (IIO) is to provide support for devices that in some sense perform either analog-to-digital conversion (ADC) or digital-to-analog conversion (DAC) or both. The aim is to fill the gap between the somewhat similar hwmon and input subsystems. Hwmon is directed at low sample rate sensors used to monitor and control the system itself, like fan speed control or temperature measurement. Input is, as its name suggests, focused on human interaction input devices (keyboard, mouse, touchscreen). In some cases there is considerable overlap between these and IIO.
@@ -20,7 +22,7 @@ Usually these sensors are connected via SPI or I2C. A common use case of the sen
 
 ## Project Ideas
 
-**TO BE UPDATED**
+**This is an example project, the IIO Driver group is not mentoring this year.**
 
 ### Create a Linux IIO driver for Analog Devices, Inc.'s ADE9113 Isolated, Sigma-Delta Analog to Digital Converter
 
