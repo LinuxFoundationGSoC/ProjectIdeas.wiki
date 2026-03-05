@@ -2,6 +2,8 @@
 
 **Unfortunately, we are not mentoring this year. Most probably we will come back in later editions of the GSoC.**
 
+**We recommend to apply as GSoC contributor in the [[Device tree bindings conversions|GSoC-2026-Device-Tree-Bindings]] group instead.**
+
 [[Go back to the main GSoC Linux Foundation page|Google-Summer-of-Code-2026]]
 
 Repository: <https://github.com/kworkflow/kworkflow>
