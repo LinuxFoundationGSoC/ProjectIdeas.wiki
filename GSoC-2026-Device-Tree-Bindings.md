@@ -74,3 +74,4 @@ The project is considered successful if the code is accepted into mainline Linux
 Mentors:
  * Daniel Baluta <daniel.baluta@nxp.com>
  * Simona Toaca <simona.toaca@nxp.com>
+ * Dhruva Gole <d-gole@ti.com>
