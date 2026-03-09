@@ -42,6 +42,7 @@ How to create a small patch?
 - Use make C=2 to identify issues and fix them. Not all reports are valid please discuss with the mentors
 - One simple warning to fix is ```warning: symbol XYZ was not declared. Should it be static?```. Fix this by making the function or variable static.
 
+*** PLEASE HAVE AT LEAST ONE SIMPLE PATCH FROM ABOVE MERGED BEFORE SENDING CONVERSION PATCHES ***
 ### 3. Convert .txt file to yaml 
 
 - look inside `Documentation/devicetree/bindings`
