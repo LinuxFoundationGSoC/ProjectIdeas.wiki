@@ -44,6 +44,7 @@ How to create a small patch?
 - One simple warning to fix is ```warning: symbol XYZ was not declared. Should it be static?```. Fix this by making the function or variable static.
 
 *** In order to get to work for conversion patches you need to have at least one patch from above merged ***
+
 ### 3. Convert .txt file to yaml 
 
 - Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
@@ -65,7 +66,7 @@ How to create a small patch?
 ```
 $ cd linux/
 
-# search for dts files in `arch/arm64` which using `hisilicon,hi6220-mbox` compatbile
+# search for dts files in `arch/arm64` which are using `hisilicon,hi6220-mbox` compatbile
 $ git grep hisilicon,hi6220-mbox -- arch/arm64
 arch/arm64/boot/dts/hisilicon/hi6220.dtsi:                      compatible = "hisilicon,hi6220-mbox";
 $ git grep hi6220.dtsi -- arch/arm64
