@@ -97,7 +97,7 @@ $ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make dt_binding_check
 # validates DTB against all schemas
 $ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y hisilicon/hi6220-hikey.dtb
 ```
-
+Create a conversion patch and send it to mentors for review, as a reply explain how did you verify that patch is correct. Explain what commands did you use and paste the output of the commands.
 
 Desired knowledge: C, shell scripting, make, git
 
