@@ -71,7 +71,7 @@ arch/arm64/boot/dts/hisilicon/hi6220.dtsi:                      compatible = "hi
 $ git grep hi6220.dtsi -- arch/arm64
 arch/arm64/boot/dts/hisilicon/hi6220-hikey.dts:#include "hi6220.dtsi"
 # We found arch/arm64/boot/dts/hisilicon/hi6220-hikey.dts to be using the `hisilicon,hi6220-mbox`
-[arch/arm64]$ cat arch/arm64/boot/dts/hisilicon/Makefile 
+$ cat arch/arm64/boot/dts/hisilicon/Makefile 
 dtb-$(CONFIG_ARCH_HISI) += hi6220-hikey.dtb
 # Symbol CONFIG_ARCH_HISI builds `arch/arm64/boot/dts/hisilicon/hi6220-hikey.dts` which uses `hisilicon,hi6220-mbox` compatible string
 # Check to see if this symbol is enabled by arm64 defconfig
