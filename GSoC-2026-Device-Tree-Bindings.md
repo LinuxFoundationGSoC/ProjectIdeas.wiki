@@ -99,6 +99,11 @@ $ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y hisilicon/hi6220
 ```
 Create a conversion patch and send it to mentors for review, as a reply explain how did you verify that patch is correct. Explain what commands did you use and paste the output of the commands.
 
+### Resources 
+
+* [Tips and tricks for validating devicetree sources with device tree schema](https://www.linaro.org/blog/tips-and-tricks-for-validating-devicetree-sources-with-the-devicetree-schema/)
+* [How to Get Your DT Schema Bindings Accepted in Less Than 10 Iterations](https://www.youtube.com/watch?v=JrwZ4xLBU38)
+
 Desired knowledge: C, shell scripting, make, git
 
 Code license: GPL-2.0-only OR BSD-2-Clause
