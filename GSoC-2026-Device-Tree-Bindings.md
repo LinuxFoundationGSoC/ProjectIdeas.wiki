@@ -52,10 +52,6 @@ How to create a small patch?
   - start with small and simple `.txt` file and convert it to yaml
   - discuss with your mentor about your chosen file and after that start working on the patch
 - Review patch your mentors by email first and only after mentors agree with the patch send it to community.
-- Always verify your patch before submitting for review
-  - `make dt_binding_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
-  - `make dtbs_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
-  - `make DT_CHECKER_FLAGS=-m dt_binding_check`
 
 ### How to pick a good `txt` file to convert
 
@@ -81,6 +77,20 @@ dtb-$(CONFIG_ARCH_HISI) += hi6220-hikey.dtb
 $ cat arch/arm64/configs/defconfig | grep CONFIG_ARCH_HISI
 CONFIG_ARCH_HISI=y
 ```
+
+### Verify your device tree binding file
+
+- Assume that you want to convert `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.txt` the new yaml file will be named `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml`
+
+ The following commands will help verify that newly introduced binding is correct:
+
+```
+  - make dt_binding_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml #validates that yaml binding itself is correct 
+  - ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y DT_SCHEMA_FILES=hisilicon,hi6220-mailbox.yaml hisilicon/hi6220-hikey.dtb # validates DTB against your specified schema
+  - ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make dt_binding_check # validates all bindings. Might be important if your changes affect other bindings.
+  - ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y hisilicon/hi6220-hikey.dtb  # validates DTB against all schemas
+```
+
 
 Desired knowledge: C, shell scripting, make, git
 
