@@ -21,8 +21,10 @@ Before writing your proposal you need to:
 - Write an email to project Mentor announcing your intention to work on the proposal.
 - Join #linux-imx IRC channel on libera.chat server and introduce yourself. You can use [irccloud](https://www.irccloud.com/irc/libera.chat/channel/linux-imx) or any other IRC client.
 - Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
-- Create a small patch that converts a device tree binding `.txt` file to `yaml`
-- Before sending the patch to the community please do review it with mentors! 
+- Before sending any contribution to the community please *do review* it with mentors! 
+- Create a small patch that fixes a trivial issue in `drivers/staging`. See points 1) and 2) below to learn the process. Only after this patch is accepted by the community you can go and work on the next step.
+- Create a small patch converts a device tree binding `.txt` file to `yaml` (see point 3 below)
+
 
 How to create a small patch?
 
