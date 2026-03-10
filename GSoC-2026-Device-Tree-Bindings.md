@@ -20,7 +20,6 @@ You can have a look at this [example](https://lore.kernel.org/lkml/2023021113475
 Before writing your proposal you need to:
 - Write an email to project Mentor announcing your intention to work on the proposal.
 - Join #linux-imx IRC channel on libera.chat server and introduce yourself. You can use [irccloud](https://www.irccloud.com/irc/libera.chat/channel/linux-imx) or any other IRC client.
-- Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
 - Before sending any contribution to the community please *do review* it with mentors! 
 - Create a small patch that fixes a trivial issue in `drivers/staging`. See points 1) and 2) below to learn the process. Only after this patch is accepted by the community you can go and work on the next step.
 - Create a small patch converts a device tree binding `.txt` file to `yaml` (see point 3 below)
@@ -47,11 +46,11 @@ How to create a small patch?
 *** In order to get to work for conversion patches you need to have at least one patch from above merged ***
 ### 3. Convert .txt file to yaml 
 
-- look inside `Documentation/devicetree/bindings`
+- Watch this [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) from Krzysztof and get a feel of the work should be done in the project.
+- Look inside `Documentation/devicetree/bindings`
   - start with small and simple `.txt` file and convert it to yaml
   - discuss with your mentor about your chosen file and after that start working on the patch
-- Watch again the [presentation](https://www.youtube.com/watch?v=JrwZ4xLBU38) and 
-- Review patch your mentor by email first and after that send it to community
+- Review patch your mentors by email first and only after mentors agree with the patch send it to community.
 - Always verify your patch before submitting for review
   - `make dt_binding_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
   - `make dtbs_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/trivial-devices.yaml`
