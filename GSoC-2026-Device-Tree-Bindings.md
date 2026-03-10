@@ -80,15 +80,22 @@ CONFIG_ARCH_HISI=y
 
 ### Verify your device tree binding file
 
-- Assume that you want to convert `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.txt` the new yaml file will be named `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml`
+Continue with file to be converted as above `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.txt` the new yaml file will be named `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml`
 
- The following commands will help verify that newly introduced binding is correct:
+The following commands will help verify that newly introduced binding is correct. Look at this [post](https://www.linaro.org/blog/tips-and-tricks-for-validating-devicetree-sources-with-the-devicetree-schema/) for more tips and tricks:
 
 ```
-  - make dt_binding_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml #validates that yaml binding itself is correct 
-  - ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y DT_SCHEMA_FILES=hisilicon,hi6220-mailbox.yaml hisilicon/hi6220-hikey.dtb # validates DTB against your specified schema
-  - ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make dt_binding_check # validates all bindings. Might be important if your changes affect other bindings.
-  - ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y hisilicon/hi6220-hikey.dtb  # validates DTB against all schemas
+# validates that yaml binding itself is correct 
+$ make dt_binding_check DT_SCHEMA_FILES=Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml 
+
+# validates DTB against specified schema
+$ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y DT_SCHEMA_FILES=hisilicon,hi6220-mailbox.yaml hisilicon/hi6220-hikey.dtb 
+
+# validates all bindings. Might be important if your changes affect other bindings.
+$ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make dt_binding_check
+
+# validates DTB against all schemas
+$ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y hisilicon/hi6220-hikey.dtb
 ```
 
 
