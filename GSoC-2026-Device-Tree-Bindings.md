@@ -59,20 +59,22 @@ How to create a small patch?
 ### How to pick a good `txt` file to convert
 
 * Look for low hanging fruits, small files, with few properties to document
-* The file should document a `compatible` string that has a driver associated
-* Please convert bindings which have active DTS users. First choose bindings with DTS built by arm64 defconfig, then next choice by arm multi_v7 defconfig. Then any other ARM or different architecture DTS.
+* As suggested by Krzysztof Kozlowski on this [post](https://social.kernel.org/notice/Ai9hYRUKo8suzX3zNY) we should only look on converting bindings which have active DTS users. First choose bindings with DTS built by arm64 defconfig, then next choice by arm multi_v7 defconfig. Then any other ARM or different architecture DTS.
 * e.g Let's say you want to convert `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.txt`. This file documents the compatbile string `hisilicon,hi6220-mbox`. We need to check if this compatible has any active users build by arm64 defconfig.
 
 ```
 $ cd linux/
+
 # search for dts files in `arch/arm64` which using `hisilicon,hi6220-mbox` compatbile
 $ git grep hisilicon,hi6220-mbox -- arch/arm64
 arch/arm64/boot/dts/hisilicon/hi6220.dtsi:                      compatible = "hisilicon,hi6220-mbox";
 $ git grep hi6220.dtsi -- arch/arm64
 arch/arm64/boot/dts/hisilicon/hi6220-hikey.dts:#include "hi6220.dtsi"
+
 # We found arch/arm64/boot/dts/hisilicon/hi6220-hikey.dts to be using the `hisilicon,hi6220-mbox`
 $ cat arch/arm64/boot/dts/hisilicon/Makefile 
 dtb-$(CONFIG_ARCH_HISI) += hi6220-hikey.dtb
+
 # Symbol CONFIG_ARCH_HISI builds `arch/arm64/boot/dts/hisilicon/hi6220-hikey.dts` which uses `hisilicon,hi6220-mbox` compatible string
 # Check to see if this symbol is enabled by arm64 defconfig
 $ cat arch/arm64/configs/defconfig | grep CONFIG_ARCH_HISI
