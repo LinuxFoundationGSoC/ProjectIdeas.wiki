@@ -18,21 +18,21 @@ $ linux/Documentation/devicetree/bindings$ find . -name '*.txt' | wc -l
 You can have a look at this [example](https://lore.kernel.org/lkml/20230211134755.86061-1-krzysztof.kozlowski@linaro.org/T/) of a conversion patch looks like.
 
 Before writing your proposal you need to:
-- Write an email to project Mentor announcing your intention to work on the proposal.
+- Write an email to all the project mentors announcing your intention to work on the proposal with the subject prefix [GSOC DT Bindings].
 - Join #linux-imx IRC channel on libera.chat server and introduce yourself. You can use [irccloud](https://www.irccloud.com/irc/libera.chat/channel/linux-imx) or any other IRC client.
-- Before sending any contribution to the community please *do review* it with mentors! 
+- Before sending any contribution to the community please *do review* it with mentors first! (**VERY IMPORTANT**)
 - Create a small patch that fixes a trivial issue in `drivers/staging`. See points 1) and 2) below to learn the process. Only after this patch is accepted by the community you can go and work on the next step.
-- Create a small patch converts a device tree binding `.txt` file to `yaml` (see point 3 below)
+- Create a small patch that converts a device tree binding `.txt` file to `yaml` (see point 3 below)
 
 
-How to create a small patch?
+## How to create a small patch?
 
-*** PLEASE FIRST REVIEW THE PATCHES WITH MENTORS BEFORE SENDING THEM TO THE LINUX KERNEL COMMUNITY***
+**!!PLEASE FIRST REVIEW THE PATCHES WITH MENTORS BEFORE SENDING THEM TO THE LINUX KERNEL COMMUNITY!!**
 
 - clone the Linux kernel tree: `git clone git://git.kernel.org/pub/scm/linux/kernel/git/next/linux-next.git`
 - watch Greg-KH [presentation](https://www.youtube.com/watch?v=LLBrBBImJt4) on how to submit a patch to the linux kernel
 
-### 1.Use ./scripts/checkpatch.pl to fix coding style errors in linux/drivers/staging directory
+### 1.Use `./scripts/checkpatch.pl` to fix coding style errors in linux/drivers/staging directory
 
 - Read about how to create your first [patch](http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/).
 - Use ```./scripts/checkpatch.pl``` to identify issues and fix them. Not all reports are valid please discuss with mentors.
