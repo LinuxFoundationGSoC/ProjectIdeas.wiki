@@ -1,10 +1,8 @@
-## Proposal 1: Convert device tree bindings to DT schema
-
-** USAGE OF LLMs is discouraged! **
-
-** DO NOT SEND PATCHES GENERATED WITH LLM to Linux kernel maintainers.**
+** USAGE OF LLMs is discouraged! - DO NOT SEND PATCHES GENERATED WITH LLM to Linux kernel maintainers.**
 
 ** You can use LLM to verify your patch, to review it but always check everything with your own mind **
+
+## Proposal 1: Convert device tree bindings to DT schema
 
 
 1 contributor medium-size (175hours)
