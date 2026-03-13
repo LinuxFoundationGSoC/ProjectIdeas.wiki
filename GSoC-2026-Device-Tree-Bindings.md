@@ -1,6 +1,8 @@
-** USAGE OF LLMs is discouraged! - DO NOT SEND PATCHES GENERATED WITH LLM to Linux kernel maintainers.**
+**USAGE OF LLMs is discouraged! - DO NOT SEND PATCHES GENERATED WITH LLM to Linux kernel maintainers.**
 
-** You can use LLM to verify your patch, to review it but always check everything with your own mind **
+**You can use LLM to verify your patch, to review it but always check everything with your own mind**
+
+---
 
 ## Proposal 1: Convert device tree bindings to DT schema
 
@@ -28,7 +30,11 @@ Before writing your proposal you need to:
 - Before sending any contribution to the community please *do review* it with mentors first! (**VERY IMPORTANT**)
 - Create a small patch that fixes a trivial issue in `drivers/staging`. See points 1) and 2) below to learn the process. Only after this patch is accepted by the community you can go and work on the next step.
 - Create a small patch that converts a device tree binding `.txt` file to `yaml` (see point 3 below)
+- When sending the patch to the community please add under the scissor line (`---`) a comment like this:
 
+```
+Note: This is part of the GSoC device tree application conversions.
+```
 
 ## How to create a small patch?
 
