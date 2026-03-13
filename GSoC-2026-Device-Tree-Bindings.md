@@ -119,3 +119,4 @@ Mentors:
  * Daniel Baluta <daniel.baluta@nxp.com>
  * Simona Toaca <simona.toaca@nxp.com>
  * Dhruva Gole <d-gole@ti.com>
+ * Manorit Chawdhry <m-chawdhry@ti.com>
