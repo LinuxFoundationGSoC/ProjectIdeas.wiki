@@ -89,7 +89,7 @@ $ cat arch/arm64/configs/defconfig | grep CONFIG_ARCH_HISI
 CONFIG_ARCH_HISI=y
 ```
 
-### Verify your device tree binding file
+### Verify your device tree binding file - MANDATORY
 
 Continue with file to be converted as above `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.txt` the new yaml file will be named `Documentation/devicetree/bindings/mailbox/hisilicon,hi6220-mailbox.yaml`
 
@@ -108,7 +108,7 @@ $ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make dt_binding_check
 # validates DTB against all schemas
 $ ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- make CHECK_DTBS=y hisilicon/hi6220-hikey.dtb
 ```
-Create a conversion patch and send it to mentors for review, as a reply explain how did you verify that patch is correct. Explain what commands did you use and paste the output of the commands.
+Create a conversion patch and send it to mentors for review, as a reply **explain how did you verify that patch is correct**. Explain what commands did you use and paste the output of the commands.
 
 ### Resources 
 
