@@ -1,6 +1,5 @@
-**USAGE OF LLMs is discouraged! - DO NOT SEND PATCHES GENERATED WITH LLM to Linux kernel maintainers.**
+**USAGE OF LLMs is FORBIDDEN to generate patches, the reply to emails or to generate the application - DO NOT SEND PATCHES GENERATED WITH LLM to Linux kernel maintainers.**
 
-**You can use LLM to verify your patch, to review it but always check everything with your own mind**
 
 ---
 
