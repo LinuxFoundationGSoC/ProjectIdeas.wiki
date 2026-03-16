@@ -33,7 +33,9 @@ Before writing your proposal you need to:
 - When sending the patch to the community please add under the scissor line (`---`) a comment like this:
 
 ```
-Note: This is part of the GSoC device tree application conversions.
+Note:
+* This patch is part of the GSoC2026 application process for device tree bindings conversions
+* https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/GSoC-2026-Device-Tree-Bindings
 ```
 
 ## How to create a small patch?
