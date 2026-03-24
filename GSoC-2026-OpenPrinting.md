@@ -32,7 +32,7 @@ The participation of the Linux Foundation in the Google Summer of Code is organi
 
   * [Tech’o’Space: Linux Leadership Without Borders: Global Open Source Impact, Part 1](https://www.youtube.com/watch?v=_hwDGmlnTCM)
   * [Tech’o’Space: Linux Leadership Without Borders: Global Open Source Impact, Part 2](https://www.youtube.com/watch?v=AkLvTI2CPFk)
-  * [Tech over Tea: The Man Making Printers Work On Linux: Till Kamppeter](https://www.youtube.com/watch?v=X8NoAXgGIP8)
+  * [Tech over Tea: The Man Making Printers Work On Linux: Till Kamppeter](https://www.youtube.com/watch?v=X8NoAXgGIP8) and  [Background + highlight clips](https://openprinting.github.io/OpenPrinting-News-Tech-over-Tea-300-Brodie-interviews-Till-Kamppeter/)
   * [Destination Linux: Till Kamppeter and Michael Sweet about the history of OpenPrinting](https://youtu.be/CLEMiM0L2Jk)
   * [Ubuntu Indaba: Till Kamppeter and Michael Sweet about the New Architecture](https://www.youtube.com/watch?v=P22DOu_ahBo)
   * [Ubuntu Office Hours: Till Kamppeter and Aveek Basu about the Google Summer of Code](https://www.youtube.com/watch?v=diB3wm4HB1Y)
