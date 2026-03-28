@@ -1,6 +1,6 @@
 # Google Summer of Code Contributor Application Template
 
-Please use the scheme shown here for your contributor application. If you have any questions, ask on the communications platforms of the appropriate workgroup (see or [[project ideas page|Google-Summer-of-Code]]).
+Please use the scheme shown here for your contributor application. If you have any questions, ask on the communications platforms of the appropriate workgroup (see the group's project ideas page).
 
 You
 
