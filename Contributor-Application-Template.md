@@ -1,6 +1,6 @@
 # Google Summer of Code Contributor Application Template
 
-Please use the scheme shown here for your contributor application. If you have any questions, ask on the mailing list or in the IRC channel of the appropriate workgroup (see or [[project ideas page|Google-Summer-of-Code]]).
+Please use the scheme shown here for your contributor application. If you have any questions, ask on the communications platforms of the appropriate workgroup (see or [[project ideas page|Google-Summer-of-Code]]).
 
 You
 
@@ -8,7 +8,7 @@ You
 - Current/last occupation (Job/Position/University/College/...)
 - Short bio / overview of your background
 - Subscribe to the mailing list of the appropriate group and introduce yourself
-- Tell us your IRC nick with which you will use the group's IRC channel
+- Tell us your nick(s) with which you will use the group's communication platforms
 
 Your Coding Skills
 
@@ -21,8 +21,8 @@ In your application let us know
 Set yourself up
 
 - Set up your platform to build a GIT/Bazaar/Subversion snapshot of the current state of the project you are interested in.
-- If you need help, ask on the mailing list of the appropriate group, or in the IRC.
-- Report success on the mailing list or IRC.
+- If you need help, ask the group via one of the communication platforms they are using.
+- Report success on one of the communication platforms used by the group.
 
 You and Us
 
