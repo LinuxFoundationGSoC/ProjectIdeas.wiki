@@ -26,7 +26,6 @@ You can have a look at this [example](https://lore.kernel.org/lkml/2023021113475
 Before writing your proposal you need to:
 - Write an email to all the project mentors announcing your intention to work on the proposal with the subject prefix [GSOC DT Bindings].
 - Create a github issue under github.com/LinuxFoundationGSoC/ProjectIdeas similar to https://github.com/LinuxFoundationGSoC/ProjectIdeas/issues/1 to track all your ideas for patches/ submission details and tag mentors for their attention. 
-- Join #linux-imx IRC channel on libera.chat server and introduce yourself. You can use [irccloud](https://www.irccloud.com/irc/libera.chat/channel/linux-imx) or any other IRC client.
 - Before sending any contribution to the community please *do review* it with mentors first! (**VERY IMPORTANT**)
 - Create a small patch that fixes a trivial issue in `drivers/staging`. See points 1) and 2) below to learn the process. Only after this patch is accepted by the community you can go and work on the next step.
 - Create a small patch that converts a device tree binding `.txt` file to `yaml` (see point 3 below)
